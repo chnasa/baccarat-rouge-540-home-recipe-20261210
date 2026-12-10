@@ -20,7 +20,7 @@ Dilute: add 8.0 ml alcohol 96% total (1.0 ml for ambroxan + 7.0 ml here) to 2.0 
 
 Two-strength test: 1 drop 20% EDP on one wrist vs diluted (1 drop EDP + 1 drop alcohol ≈ 10%) on other; note fade, pick strength.
 
-Safety: patch test 24h on elbow; alcohol flammable — keep from flame, ventilate; saffron stains; oakmoss low dose. Inspired-by original, not commercial formula; materials: aroma-chemical shops: ambroxan/amberwood, oil sellers: jasmine/cedar, spice shops: saffron."""
+Safety: patch test 24h on elbow; alcohol flammable — keep from flame, ventilate; saffron stains; oakmoss low dose. Inspired-by original, not commercial formula; materials: aroma-chemical shops: ambroxan/amberwood, perfume-oil sellers: jasmine, saffron absolute."""
 
 # Recipe arithmetic, verified by hand (see README):
 #   drops: 3 + 6 + 8 + 6 + 4 + 5 + 2 + 4 + 2 = 40
@@ -38,6 +38,11 @@ Safety: patch test 24h on elbow; alcohol flammable — keep from flame, ventilat
 #   trims are non-numeric only (wear on wrists, note fade, on elbow,
 #   saffron stains, not commercial formula); dilution + ambroxan lines
 #   from ronde 2 untouched (8.0 ml total, ~50-60C dissolving not melting)
+#   final fix (outside panel): saffron absolute is NOT a spice-shop item
+#   (spice shops sell dried saffron threads) — saffron absolute now
+#   mapped to perfume-oil sellers, with jasmine; cedarwood is no
+#   longer named in the materials line (char budget), it stays in the
+#   BASE list as cedarwood 5; no trademarks
 
 
 def main() -> int:
