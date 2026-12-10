@@ -14,17 +14,20 @@ import sys
 
 RECIPE = """Rouge at Home: 40 Drops, 20% EDP, 10 ml
 
-Concentrate, 40 drops ≈ 2.0 ml. BASE first: ambroxan 4 (melt in warm water bath ~40°C, never over flame), oakmoss 2, fir balsam 4, cedarwood 5, sugar cane 2. HEART: amberwood 8, synthetic ambergris tincture 6. TOP last: jasmine absolute 6, saffron absolute 3. Macerate 28 days, dark glass, cool and dark; shake weekly, chill-filter.
+Concentrate, 40 drops ≈ 2.0 ml. BASE first: ambroxan 4 (dissolve crystals in 1.0 ml of the 8.0 ml perfumer's alcohol, warmed ~40-50°C, stir to clear), oakmoss 2, fir balsam 4, cedarwood 5, sugar cane 2. HEART: amberwood 8, synth. ambergris tincture 6. TOP last: jasmine absolute 6, saffron absolute 3. Macerate 28 days, dark glass, cool, dark; shake weekly, chill-filter.
 
-Dilute: add 8.0 ml perfumer's alcohol 96% to the 2.0 ml concentrate = 10.0 ml, 20.0% EDP (2.0/10.0). Rest 48 hours, then wear on pulse points; store dark, cool, away from children.
+Dilute: add the remaining 7.0 ml alcohol 96% to the 2.0 ml concentrate = 10.0 ml, 20.0% EDP (2.0/10.0). Rest 48 hours, then wear on pulse points; store dark, cool, away from children.
 
-Two-strength skin test: 1 drop 20% EDP on one wrist vs 1 drop diluted (1 drop EDP + 1 drop alcohol ≈ 10%) on the other; note when each fades; pick your daily strength.
+Two-strength skin test: 1 drop 20% EDP on one wrist vs 1 drop diluted (1 drop EDP + 1 drop alcohol ≈ 10%) on the other; note fade times; pick daily strength.
 
-Safety: patch test 24 hours inside the elbow; alcohol flammable — keep from flame and heat, ventilate while mixing; saffron stains fabric; oakmoss low dose. Inspired-by original, not the commercial formula; materials: aroma-chemical shops, online perfume suppliers."""
+Safety: patch test 24 hours inside the elbow; alcohol flammable — keep from flame/heat, ventilate while mixing; saffron stains fabric; oakmoss low dose. Inspired-by original, not the commercial formula; materials: online perfume suppliers."""
 
 # Recipe arithmetic, verified by hand (see README):
 #   drops: 3 + 6 + 8 + 6 + 4 + 5 + 2 + 4 + 2 = 40
 #   40 drops x 0.05 ml = 2.0 ml concentrate
+#   ambroxan solvent: 1.0 ml of the 8.0 ml alcohol (warmed ~40-50C),
+#   then 7.0 ml more at dilution
+#   1.0 + 7.0 = 8.0 ml alcohol total (counted once, never double)
 #   2.0 ml + 8.0 ml alcohol = 10.0 ml total
 #   2.0 / 10.0 = 20.0% EDP
 #   skin-test sample: 1 drop EDP (20%) + 1 drop alcohol -> 20% / 2 = ~10%
