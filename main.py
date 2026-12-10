@@ -14,13 +14,13 @@ import sys
 
 RECIPE = """Rouge at Home: 40 Drops, 20% EDP, 10 ml
 
-Concentrate, 40 drops ≈ 2.0 ml. BASE first: ambroxan 4 (dissolve crystals in 1.0 ml of the 8.0 ml perfume alcohol at ~50–60°C, stir until clear — dissolving, not melting), oakmoss 2, fir balsam 4, cedarwood 5, sugar cane 2. HEART: amberwood 8, synth. ambergris tincture 6. TOP last: jasmine absolute 6, saffron absolute 3. Macerate 28 days, dark glass, cool, dark; shake weekly, chill-filter.
+Concentrate, 40 drops ≈ 2.0 ml. BASE first: ambroxan 4 (dissolve crystals in 1.0 ml of the 8.0 ml perfume alcohol at ~50–60°C, stir until clear — dissolving, not melting), oakmoss 2, fir balsam 4, cedarwood 5, sugar cane 2. HEART: amberwood 8, synth. ambergris 6. TOP last: jasmine absolute 6, saffron absolute 3. Macerate 28 days in dark glass; shake weekly, chill-filter.
 
-Dilute: add 8.0 ml alcohol 96% total (1.0 ml for ambroxan + 7.0 ml here) to 2.0 ml concentrate = 10.0 ml, 20.0% EDP (2.0/10.0). Rest 48h, wear on pulse points; store dark, cool, away from kids.
+Dilute: add 8.0 ml alcohol 96% total (1.0 ml for ambroxan + 7.0 ml here) to 2.0 ml concentrate = 10.0 ml, 20.0% EDP (2.0/10.0). Rest 48h, wear on wrists; store cool dark, away from kids.
 
-Two-strength skin test: 1 drop 20% EDP on one wrist vs diluted (1 drop EDP + 1 drop alcohol ≈ 10%) on the other; note fade times, pick daily strength.
+Two-strength test: 1 drop 20% EDP on one wrist vs diluted (1 drop EDP + 1 drop alcohol ≈ 10%) on other; note fade, pick strength.
 
-Safety: patch test 24h inside elbow; alcohol flammable — keep from flame/heat, ventilate; saffron stains fabric; oakmoss low dose. Inspired-by original, not the commercial formula; materials: online perfume suppliers."""
+Safety: patch test 24h on elbow; alcohol flammable — keep from flame, ventilate; saffron stains; oakmoss low dose. Inspired-by original, not commercial formula; materials: aroma-chemical shops: ambroxan/amberwood, oil sellers: jasmine/cedar, spice shops: saffron."""
 
 # Recipe arithmetic, verified by hand (see README):
 #   drops: 3 + 6 + 8 + 6 + 4 + 5 + 2 + 4 + 2 = 40
@@ -33,6 +33,11 @@ Safety: patch test 24h inside elbow; alcohol flammable — keep from flame/heat,
 #   2.0 ml + 8.0 ml alcohol = 10.0 ml total
 #   2.0 / 10.0 = 20.0% EDP
 #   skin-test sample: 1 drop EDP (20%) + 1 drop alcohol -> 20% / 2 = ~10%
+#   ronde 3 fix: sources now name seller types per material
+#   (aroma-chemical shops / oil sellers / spice shops), no trademarks;
+#   trims are non-numeric only (wear on wrists, note fade, on elbow,
+#   saffron stains, not commercial formula); dilution + ambroxan lines
+#   from ronde 2 untouched (8.0 ml total, ~50-60C dissolving not melting)
 
 
 def main() -> int:
